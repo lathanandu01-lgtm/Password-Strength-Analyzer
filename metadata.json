@@ -1,0 +1,6 @@
+{
+  "name": "Password Strength Analyzer",
+  "description": "An interactive, educational password strength analyzer evaluating length, complexity, Shannon entropy, cracking times, and common leaked list matching with secure alternatives.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
